@@ -1,0 +1,15 @@
+{
+ "tag": "m4",
+ "n_train": 1008,
+ "n_valid": 91,
+ "max_seq": 512,
+ "batch": 4,
+ "grad_accum": 2,
+ "epochs": 2,
+ "max_steps": -1,
+ "lr": 0.0002,
+ "train_on_responses_only": true,
+ "best_eval_loss": 0.4388008415699005,
+ "global_step": 252,
+ "train_seconds_this_session": 907
+}

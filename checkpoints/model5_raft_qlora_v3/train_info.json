@@ -1,0 +1,15 @@
+{
+ "tag": "m5",
+ "n_train": 1083,
+ "n_valid": 96,
+ "max_seq": 2304,
+ "batch": 1,
+ "grad_accum": 8,
+ "epochs": 2,
+ "max_steps": -1,
+ "lr": 0.0002,
+ "train_on_responses_only": true,
+ "best_eval_loss": 0.2454884797334671,
+ "global_step": 272,
+ "train_seconds_this_session": 2749
+}

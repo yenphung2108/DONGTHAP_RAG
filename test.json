@@ -1,0 +1,1026 @@
+[
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c001_01",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Mùa lũ ở Đồng Tháp Mười thường diễn ra vào những tháng nào và mực nước ngập đạt độ sâu khoảng bao nhiêu mét?",
+    "ground_truth_answer": "Mùa lũ ở Đồng Tháp Mười diễn ra từ tháng 7 đến tháng 11, với nước từ thượng nguồn sông Mê Kông đổ về làm ngập toàn bộ vùng đến độ sâu từ 1 đến 3 m.",
+    "evidence": "Mùa lũ (tháng 7–11): Nước từ thượng nguồn sông Mê Kông đổ về, ngập toàn bộ Đồng Tháp Mười đến độ sâu 1–3 m.",
+    "key_facts": [
+      "Mùa lũ diễn ra từ tháng 7–11",
+      "Độ sâu ngập từ 1–3 m"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c001_02",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Loài thực vật nào đóng vai trò là thảm thực vật chủ đạo thích nghi với đất phèn ở Đồng Tháp Mười và tên khoa học của nó là gì?",
+    "ground_truth_answer": "Thảm thực vật chủ đạo thích nghi với đất phèn ở Đồng Tháp Mười là rừng tràm, có tên khoa học là Melaleuca cajuputi.",
+    "evidence": "Rừng tràm (Melaleuca cajuputi): Thảm thực vật chủ đạo, thích nghi với đất phèn.",
+    "key_facts": [
+      "Rừng tràm",
+      "Melaleuca cajuputi"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c001_03",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Đặc điểm địa hình trũng thấp kết hợp với chế độ ngập lũ mang lại những vai trò và lợi ích tự nhiên quan trọng nào cho vùng Đồng Tháp Mười?",
+    "ground_truth_answer": "Địa hình trũng thấp, bằng phẳng (độ cao 0,5–2 m so với mực nước biển) khiến nước lũ từ thượng nguồn sông Mê Kông ngập sâu (1–3 m) và dài ngày từ tháng 7 đến tháng 11. Sự kết hợp này biến Đồng Tháp Mười thành hệ thống điều tiết lũ tự nhiên quan trọng, đồng thời cung cấp nguồn nước ngọt và bồi đắp phù sa màu mỡ cho toàn vùng sau khi lũ rút trong mùa khô.",
+    "evidence": "Đồng Tháp Mười là vùng trũng thấp, bằng phẳng, độ cao chỉ 0,5–2 m so với mực nước biển. Địa hình này tạo nên đặc tính ngập lũ sâu và dài ngày mỗi năm. Mùa lũ (tháng 7–11): Nước từ thượng nguồn sông Mê Kông đổ về, ngập toàn bộ Đồng Tháp Mười đến độ sâu 1–3 m... Đây là hệ thống điều tiết lũ tự nhiên quan trọng, cung cấp nước ngọt và phù sa cho toàn vùng.",
+    "key_facts": [
+      "Địa hình trũng thấp 0,5–2 m tạo nên đặc tính ngập lũ sâu và dài ngày",
+      "Mùa lũ ngập 1–3 m",
+      "Hệ thống điều tiết lũ tự nhiên quan trọng",
+      "Cung cấp nước ngọt và phù sa bồi đắp sau khi lũ rút"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c001_04",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Tình trạng nhiễm mặn nặng trước năm 1975 đã khiến đại bộ phận Đồng Tháp Mười bị hoang hóa với những loài cây nào?",
+    "ground_truth_answer": "Tiền đề câu hỏi sai. Thách thức thổ nhưỡng lớn nhất khiến vùng Đồng Tháp Mười bị hoang hóa trước năm 1975 là do đất phèn nặng chứ không phải nhiễm mặn. Trước khi khai hoang (trước 1975), đại bộ phận vùng đất phèn nặng này bị hoang hóa với lau sậy, cỏ bàng và rừng tràm.",
+    "evidence": "Đất phèn nặng: Đây là loại đất đặc trưng và thách thức nhất của Đồng Tháp Mười. Trước khi khai hoang (trước 1975), đại bộ phận vùng này là đất hoang hóa với lau sậy, cỏ bàng và rừng tràm.",
+    "key_facts": [
+      "Tiền đề sai về đất nhiễm mặn",
+      "Đất phèn nặng là loại đất đặc trưng và thách thức nhất",
+      "Trước năm 1975 đất bị hoang hóa với lau sậy, cỏ bàng và rừng tràm"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c001_05",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Địa danh 'Đồng Tháp Mười' có nguồn gốc tên gọi xuất phát từ đâu và gắn liền với vị nhân vật lịch sử nào?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Đoạn trích kết thúc ở tiêu đề '4. NGUỒN GỐC TÊN GỌI' và không có nội dung giải thích nguồn gốc địa danh"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c003_01",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Trong phong trào kháng Pháp vào thế kỷ 19, Thiên hộ Võ Duy Dương và Đốc binh Nguyễn Tấn Kiều đã lập căn cứ tại Gò Tháp trong khoảng thời gian nào?",
+    "ground_truth_answer": "Thiên hộ Võ Duy Dương và Đốc binh Nguyễn Tấn Kiều đã lập căn cứ tại Gò Tháp trong giai đoạn từ năm 1862 đến năm 1866.",
+    "evidence": "Thiên hộ Võ Duy Dương và Đốc binh Nguyễn Tấn Kiều lập căn cứ tại Gò Tháp (1862–1866).",
+    "key_facts": [
+      "Thiên hộ Võ Duy Dương",
+      "Đốc binh Nguyễn Tấn Kiều",
+      "Gò Tháp",
+      "1862–1866"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c003_02",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Địa hình rừng tràm ở Đồng Tháp Mười đã giữ vai trò như thế nào trong việc bảo vệ và phục vụ lực lượng kháng chiến ở hai giai đoạn chống Pháp (thế kỷ 19 và giai đoạn 1945–1954)?",
+    "ground_truth_answer": "Vào thế kỷ 19, rừng tràm cùng với sình lầy và kênh rạch đóng vai trò là 'lá chắn tự nhiên' che chở, bảo vệ nghĩa quân. Đến cuộc kháng chiến chống Pháp giai đoạn 1945–1954, rừng tràm tiếp tục là nơi che giấu, đặt nhiều cơ quan đầu não, bệnh viện dã chiến và xưởng quân giới, đưa Đồng Tháp Mười trở thành 'cái nôi cách mạng' của Nam Bộ.",
+    "evidence": "Địa hình rừng tràm, sình lầy và kênh rạch là \"lá chắn tự nhiên\" bảo vệ nghĩa quân. / Kháng chiến chống Pháp (1945–1954): Đồng Tháp Mười tiếp tục là \"cái nôi cách mạng\" của Nam Bộ. Nhiều cơ quan đầu não, bệnh viện dã chiến, xưởng quân giới được đặt trong rừng tràm.",
+    "key_facts": [
+      "Thế kỷ 19: Rừng tràm là 'lá chắn tự nhiên' bảo vệ nghĩa quân",
+      "Giai đoạn 1945–1954: Rừng tràm là nơi đặt cơ quan đầu não, bệnh viện dã chiến, xưởng quân giới",
+      "Đồng Tháp Mười là cái nôi cách mạng của Nam Bộ"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c003_03",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Trong cuộc kháng chiến chống Mỹ (1954–1975), căn cứ Xẻo Quýt (Cao Lãnh) là căn cứ đầu não của Trung ương Cục miền Nam có đúng không?",
+    "ground_truth_answer": "Không đúng. Trong giai đoạn kháng chiến chống Mỹ (1954–1975), Xẻo Quýt (Cao Lãnh) là căn cứ của Tỉnh ủy Kiến Phong chứ không phải là căn cứ của Trung ương Cục miền Nam.",
+    "evidence": "Kháng chiến chống Mỹ (1954–1975): Xẻo Quýt (Cao Lãnh) là căn cứ Tỉnh ủy Kiến Phong; nhiều căn cứ bí mật hoạt động suốt chiến tranh nhờ địa hình bảo vệ.",
+    "key_facts": [
+      "Xẻo Quýt (Cao Lãnh)",
+      "Căn cứ Tỉnh ủy Kiến Phong",
+      "Kháng chiến chống Mỹ (1954–1975)"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c003_04",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Khu bảo tồn đất ngập nước Láng Sen và Vườn quốc gia Tràm Chim có diện tích bao nhiêu hecta?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Láng Sen",
+      "Tràm Chim",
+      "Diện tích khu bảo tồn"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c000_01",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Cụ Phó bảng Nguyễn Sinh Sắc sinh năm nào và đỗ khoa thi Hội vào năm nào?",
+    "ground_truth_answer": "Cụ Nguyễn Sinh Sắc sinh năm 1862 và đỗ khoa thi Hội năm 1901 tại Huế.",
+    "evidence": "Sinh: 1862, tại làng Kim Liên, huyện Nam Đàn, tỉnh Nghệ An. — Học vị: Phó bảng (đỗ khoa thi Hội năm 1901 tại Huế).",
+    "key_facts": [
+      "Sinh năm 1862",
+      "Đỗ khoa thi Hội năm 1901"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c000_02",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Cụ Nguyễn Sinh Sắc là thân phụ của ai?",
+    "ground_truth_answer": "Cụ Nguyễn Sinh Sắc là thân phụ (cha) của Chủ tịch Hồ Chí Minh.",
+    "evidence": "Thân thế: Là thân phụ (cha) của Chủ tịch Hồ Chí Minh — lãnh tụ kính yêu của dân tộc Việt Nam.",
+    "key_facts": [
+      "Thân phụ của Chủ tịch Hồ Chí Minh"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c000_03",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Sau khi bị triều đình Huế cách chức và rời quan trường, cụ Nguyễn Sinh Sắc đã làm những công việc gì để sinh sống tại làng Hòa An?",
+    "ground_truth_answer": "Sau khi rời quan trường khoảng năm 1910 và dừng chân tại làng Hòa An, cụ sống thanh bạch bằng cách dạy học chữ Hán cho con em dân địa phương, bốc thuốc chữa bệnh giúp người nghèo không lấy tiền, viết câu đối, thư pháp, và truyền bá tinh thần yêu nước, chống thực dân.",
+    "evidence": "Tại đây, cụ sống cuộc đời thanh bạch, giản dị: - Dạy học chữ Hán cho con em dân địa phương. - Bốc thuốc chữa bệnh giúp người nghèo... - Viết câu đối, thư pháp. - Truyền bá tinh thần yêu nước, chống thực dân.",
+    "key_facts": [
+      "Dạy học chữ Hán",
+      "Bốc thuốc chữa bệnh giúp người nghèo",
+      "Viết câu đối, thư pháp",
+      "Truyền bá tinh thần yêu nước"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c000_04",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Tại sao cụ Nguyễn Sinh Sắc lại được triều đình Huế thăng chức sau khi đỗ Phó bảng?",
+    "ground_truth_answer": "Tiền đề của câu hỏi không chính xác. Cụ không được thăng chức mà sau khi ra làm quan, do bất bình trước nạn cường hào ức hiếp dân lành nên cụ đã bị triều đình Huế cách chức và hạ bệ.",
+    "evidence": "Sau khi đỗ Phó bảng, cụ ra làm quan tại Huế nhưng không màng danh vị. Do cụ bất bình trước nạn cường hào ức hiếp dân lành, cụ bị triều đình Huế cách chức và hạ bệ.",
+    "key_facts": [
+      "Không được thăng chức",
+      "Bị cách chức và hạ bệ do bất bình trước nạn cường hào"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c000_05",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Khu di tích lịch sử văn hóa Nguyễn Sinh Sắc hiện nay có tổng diện tích là bao nhiêu mét vuông?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Không có thông tin về diện tích khu di tích trong văn bản"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c001_01",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Khu di tích lịch sử - văn hóa Nguyễn Sinh Sắc có diện tích khuôn viên khoảng bao nhiêu?",
+    "ground_truth_answer": "Diện tích khuôn viên của Khu di tích lịch sử - văn hóa Nguyễn Sinh Sắc là khoảng 3,6 ha (có tài liệu ghi đến 10 ha tùy giai đoạn quy hoạch).",
+    "evidence": "- Diện tích khuôn viên: khoảng 3,6 ha (có tài liệu ghi đến 10 ha tùy giai đoạn quy hoạch).",
+    "key_facts": [
+      "Diện tích khuôn viên",
+      "khoảng 3,6 ha đến 10 ha"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c001_02",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Khu di tích lịch sử - văn hóa Nguyễn Sinh Sắc được Bộ Văn hóa - Thông tin xếp hạng là Di tích Lịch sử - Văn hóa cấp Quốc gia vào ngày tháng năm nào?",
+    "ground_truth_answer": "Khu di tích được xếp hạng là Di tích Lịch sử - Văn hóa cấp Quốc gia vào ngày 9 tháng 4 năm 1992.",
+    "evidence": "- Ngày 9 tháng 4 năm 1992: Khu di tích được Bộ Văn hóa - Thông tin (nay là Bộ Văn hóa, Thể thao và Du lịch) xếp hạng là Di tích Lịch sử - Văn hóa cấp Quốc gia.",
+    "key_facts": [
+      "Ngày 9 tháng 4 năm 1992",
+      "Di tích Lịch sử - Văn hóa cấp Quốc gia"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c001_03",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Địa chỉ cụ thể của Khu di tích lịch sử - văn hóa Nguyễn Sinh Sắc nằm ở đâu và công trình quan trọng nhất tại đây mang kiến trúc hình gì?",
+    "ground_truth_answer": "Khu di tích nằm tại Số 137 đường Phạm Hữu Lầu, Phường 4, Thành phố Cao Lãnh, Tỉnh Đồng Tháp. Công trình quan trọng nhất là phần mộ cụ Phó bảng Nguyễn Sinh Sắc với vòm mộ hình cánh sen cách điệu.",
+    "evidence": "- Địa chỉ: Số 137 đường Phạm Hữu Lầu, Phường 4, Thành phố Cao Lãnh, Tỉnh Đồng Tháp.\nPhần mộ được xây dựng trang trọng với vòm mộ hình cánh sen cách điệu, có 9 đầu rồng chầu vào",
+    "key_facts": [
+      "Số 137 đường Phạm Hữu Lầu, Phường 4, Thành phố Cao Lãnh, Tỉnh Đồng Tháp",
+      "vòm mộ hình cánh sen cách điệu"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c001_04",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Khu di tích lịch sử - văn hóa Nguyễn Sinh Sắc được Bộ Văn hóa - Thông tin xếp hạng di tích cấp quốc gia vào ngày 9 tháng 4 năm 2002 phải không?",
+    "ground_truth_answer": "Tiền đề năm 2002 trong câu hỏi là sai. Theo đoạn trích, khu di tích được xếp hạng là Di tích Lịch sử - Văn hóa cấp Quốc gia vào ngày 9 tháng 4 năm 1992.",
+    "evidence": "- Ngày 9 tháng 4 năm 1992: Khu di tích được Bộ Văn hóa - Thông tin (nay là Bộ Văn hóa, Thể thao và Du lịch) xếp hạng là Di tích Lịch sử - Văn hóa cấp Quốc gia.",
+    "key_facts": [
+      "Ngày 9 tháng 4 năm 1992",
+      "Tiền đề sai năm 2002"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c001_05",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Cụ Phó bảng Nguyễn Sinh Sắc sinh năm nào và quê quán gốc ở đâu?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Năm sinh của cụ Nguyễn Sinh Sắc",
+      "Quê quán gốc"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c003_01",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Khu di tích Nguyễn Sinh Sắc tại Đồng Tháp được xem là 'địa chỉ đỏ' nhằm mục đích gì đối với thế hệ trẻ?",
+    "ground_truth_answer": "Khu di tích Nguyễn Sinh Sắc là 'địa chỉ đỏ' dùng để giáo dục truyền thống yêu nước cho thế hệ trẻ.",
+    "evidence": "- Là 'địa chỉ đỏ' giáo dục truyền thống yêu nước cho thế hệ trẻ.",
+    "key_facts": [
+      "Khu di tích Nguyễn Sinh Sắc",
+      "địa chỉ đỏ",
+      "giáo dục truyền thống yêu nước cho thế hệ trẻ"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c003_02",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Khi tham quan Khu di tích Nguyễn Sinh Sắc, du khách có thể kết hợp ghé thăm những địa điểm nào khác tại Thành phố Cao Lãnh?",
+    "ground_truth_answer": "Khi đến tham quan Khu di tích Nguyễn Sinh Sắc tại TP. Cao Lãnh, du khách có thể kết hợp tham quan các điểm lân cận gồm chùa Kiến An Cung và chợ Cao Lãnh.",
+    "evidence": "Kết hợp tham quan với các điểm lân cận tại TP. Cao Lãnh: chùa Kiến An Cung, chợ Cao Lãnh.",
+    "key_facts": [
+      "Khu di tích Nguyễn Sinh Sắc",
+      "TP. Cao Lãnh",
+      "chùa Kiến An Cung",
+      "chợ Cao Lãnh"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c003_03",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Khu di tích Nguyễn Sinh Sắc ở Đồng Tháp là nơi thể hiện tình cảm của nhân dân với danh nhân nào khác ngoài Chủ tịch Hồ Chí Minh?",
+    "ground_truth_answer": "Tiền đề của câu hỏi không chính xác. Đoạn trích không nhắc đến việc thể hiện tình cảm với danh nhân nào khác, mà khẳng định đây là nơi thể hiện tình cảm đặc biệt của nhân dân Đồng Tháp với Chủ tịch Hồ Chí Minh.",
+    "evidence": "- Thể hiện tình cảm đặc biệt của nhân dân Đồng Tháp với Chủ tịch Hồ Chí Minh.",
+    "key_facts": [
+      "tình cảm của nhân dân Đồng Tháp",
+      "Chủ tịch Hồ Chí Minh"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a_c003_04",
+    "doc_id": "DT_LICH_SU_khu_di_tich_lich_su_b6cd4f7a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Khu di tích Nguyễn Sinh Sắc tại Đồng Tháp được chính thức khởi công xây dựng và khánh thành vào năm nào?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "năm khởi công",
+      "năm khánh thành",
+      "Khu di tích Nguyễn Sinh Sắc"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_anh_hung_khang_phap_cf9fc908_c001_01",
+    "doc_id": "DT_LICH_SU_anh_hung_khang_phap_cf9fc908",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Võ Duy Dương vào Nam Kỳ chiêu dân khai hoang lập ấp tại vùng Ba Giồng (Định Tường) vào năm nào?",
+    "ground_truth_answer": "Võ Duy Dương vào Nam Kỳ chiêu dân khai hoang lập ấp tại vùng Ba Giồng (Định Tường) vào năm 1857.",
+    "evidence": "Năm 1857: Vào Nam Kỳ, chiêu dân khai hoang lập ấp tại vùng Ba Giồng (Định Tường), trở thành người có uy tín lớn trong nhân dân.",
+    "key_facts": [
+      "Năm 1857",
+      "Ba Giồng (Định Tường)"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_anh_hung_khang_phap_cf9fc908_c001_02",
+    "doc_id": "DT_LICH_SU_anh_hung_khang_phap_cf9fc908",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Đại bản doanh kháng chiến do Võ Duy Dương xây dựng sau Hòa ước 1862 nằm ở đâu và bị quân Pháp tấn công đánh tan vào năm nào?",
+    "ground_truth_answer": "Sau Hòa ước 1862, Võ Duy Dương cùng các sĩ phu yêu nước rút về vùng Đồng Tháp Mười, xây dựng đại bản doanh kháng chiến tại Gò Tháp (huyện Tháp Mười). Căn cứ này bị quân Pháp huy động lực lượng lớn tấn công và đánh tan vào năm 1866.",
+    "evidence": "Sau Hòa ước 1862: Triều đình nhượng bộ, nhưng Võ Duy Dương kiên quyết không chấp nhận. Ông cùng các sĩ phu yêu nước rút về vùng Đồng Tháp Mười, xây dựng Gò Tháp (huyện Tháp Mười) thành đại bản doanh kháng chiến. [...] Năm 1866: Pháp huy động lực lượng lớn tấn công căn cứ Gò Tháp. Nghĩa quân bị đánh tan, Võ Duy Dương phải rút lui sang Campuchia và mất tại đây trong hoàn cảnh lưu vong.",
+    "key_facts": [
+      "Gò Tháp (huyện Tháp Mười)",
+      "Đồng Tháp Mười",
+      "Năm 1866"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_anh_hung_khang_phap_cf9fc908_c001_03",
+    "doc_id": "DT_LICH_SU_anh_hung_khang_phap_cf9fc908",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Năm 1859, khi Pháp đánh chiếm thành Gia Định, Võ Duy Dương đã tích cực tham gia kháng chiến cùng Trương Định và được phong chức gì?",
+    "ground_truth_answer": "Thông tin trong câu hỏi có tiền đề sai. Năm 1859, khi Pháp đánh chiếm thành Gia Định, Võ Duy Dương tích cực tham gia kháng chiến cùng Nguyễn Tri Phương (không phải Trương Định). Tại đây, ông được phong chức Chánh quản đạo.",
+    "evidence": "Năm 1859: Khi Pháp đánh chiếm thành Gia Định, ông tích cực tham gia kháng chiến cùng Nguyễn Tri Phương, được phong chức Chánh quản đạo.",
+    "key_facts": [
+      "Sai tiền đề: cùng Trương Định",
+      "Đúng thực tế: cùng Nguyễn Tri Phương",
+      "Chức vụ: Chánh quản đạo"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_anh_hung_khang_phap_cf9fc908_c001_04",
+    "doc_id": "DT_LICH_SU_anh_hung_khang_phap_cf9fc908",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Võ Duy Dương sinh năm bao nhiêu và quê quán gốc của ông ở đâu trước khi vào Nam Kỳ?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "năm sinh của Võ Duy Dương",
+      "quê quán gốc"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c002_01",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Người Pháp gọi vùng Đồng Tháp Mười bằng tên tiếng Pháp là gì và tên gọi này phản ánh đặc điểm tự nhiên nào của vùng?",
+    "ground_truth_answer": "Người Pháp gọi vùng Đồng Tháp Mười là \"Plaine des Joncs\" (Đồng cỏ lác). Tên gọi này phản ánh thảm thực vật cỏ lác đặc trưng của vùng trước khi khai hoang.",
+    "evidence": "Tên gọi của người Pháp: \"Plaine des Joncs\" (Đồng cỏ lác) — phản ánh thảm thực vật cỏ lác đặc trưng trước khi khai hoang.",
+    "key_facts": [
+      "Plaine des Joncs",
+      "Đồng cỏ lác",
+      "thảm thực vật cỏ lác đặc trưng"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c002_02",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "so_lieu",
+    "question": "Địa danh \"Đồng Tháp Mười\" xuất hiện từ thế kỷ thứ mấy và lưu dân người Việt bắt đầu khai phá vùng này từ thời gian nào?",
+    "ground_truth_answer": "Địa danh \"Đồng Tháp Mười\" xuất hiện từ thế kỷ 19, và các lưu dân người Việt bắt đầu khai phá vùng đất này từ cuối thế kỷ 17.",
+    "evidence": "Địa danh \"Đồng Tháp Mười\" xuất hiện từ thế kỷ 19. ... nhiều lưu dân bắt đầu khai phá vùng Đồng Tháp Mười từ cuối thế kỷ 17.",
+    "key_facts": [
+      "thế kỷ 19",
+      "cuối thế kỷ 17"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c002_03",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Trước thế kỷ 17, người Chăm đã định cư ở các vùng trũng thấp của Đồng Tháp Mười và sinh sống chủ yếu bằng nghề làm gốm có đúng không?",
+    "ground_truth_answer": "Tiền đề câu hỏi không chính xác. Trước thế kỷ 17, cư dân cư trú tại Đồng Tháp Mười là người Khmer (không phải người Chăm). Họ cư trú ở các giồng đất cao (chứ không phải vùng trũng thấp) và sinh sống bằng nghề đánh bắt cá và trồng lúa nước (không phải nghề làm gốm).",
+    "evidence": "Trước khi người Việt đến khai phá, Đồng Tháp Mười là vùng đất hoang vu, thưa dân. Người Khmer cư trú ở các giồng đất cao trong vùng, sống bằng nghề đánh bắt cá và trồng lúa nước.",
+    "key_facts": [
+      "Người Khmer cư trú ở các giồng đất cao",
+      "Sống bằng nghề đánh bắt cá và trồng lúa nước"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_dong_thap_muoi_vung_3da9b05a_c002_04",
+    "doc_id": "DT_LICH_SU_dong_thap_muoi_vung_3da9b05a",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Hiện nay vùng Đồng Tháp Mười có tổng diện tích tự nhiên là bao nhiêu héc-ta và trải dài qua những tỉnh thành nào?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5_c008_01",
+    "doc_id": "DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5",
+    "category": "lich_su",
+    "question_type": "factoid",
+    "question": "Tên tác giả của bài viết 'Tìm lại tên cho những người đã ngã xuống - Kỳ 2: Gìn giữ hy vọng trong từng mẫu hài cốt' là gì?",
+    "ground_truth_answer": "Tác giả của bài viết là Việt Tiến.",
+    "evidence": "Việt Tiến",
+    "key_facts": [
+      "Tác giả bài viết",
+      "Việt Tiến"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5_c008_02",
+    "doc_id": "DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5",
+    "category": "lich_su",
+    "question_type": "multi-hop",
+    "question": "Sự trở về của những người lính mang theo những ý nghĩa và giá trị đạo lý nào được thế hệ hôm nay gìn giữ?",
+    "ground_truth_answer": "Sự trở về của người lính không chỉ là sự trở về của một con người mà còn là sự trở về của ký ức, lòng biết ơn và đạo lý 'Uống nước nhớ nguồn', được tiếp nối bằng trách nhiệm, khoa học và sự tri ân.",
+    "evidence": "Đó không chỉ là sự trở về của một người lính. Đó còn là sự trở về của ký ức, của lòng biết ơn và của đạo lý “Uống nước nhớ nguồn” được các thế hệ hôm nay gìn giữ và tiếp nối bằng trách nhiệm, bằng khoa học và bằng tất cả sự tri ân đối với những người đã hiến trọn tuổi xuân cho độc lập, tự do của Tổ quốc.",
+    "key_facts": [
+      "Sự trở về của ký ức và lòng biết ơn",
+      "Đạo lý Uống nước nhớ nguồn",
+      "Trách nhiệm, khoa học và sự tri ân"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5_c008_03",
+    "doc_id": "DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5",
+    "category": "lich_su",
+    "question_type": "false-premise",
+    "question": "Bài viết này thuộc Kỳ thứ mấy trong loạt bài và do tác giả Nguyễn Văn A viết?",
+    "ground_truth_answer": "Tiền đề bài viết do Nguyễn Văn A viết là sai. Bài viết này thuộc Kỳ 2 và do tác giả Việt Tiến thực hiện.",
+    "evidence": "Tìm lại tên cho những người đã ngã xuống - Kỳ 2: Gìn giữ hy vọng trong từng mẫu hài cốt / Việt Tiến",
+    "key_facts": [
+      "Tác giả thực tế là Việt Tiến",
+      "Bài viết thuộc Kỳ 2"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5_c008_04",
+    "doc_id": "DT_LICH_SU_tim_lai_ten_cho_nhun_44a40bc5",
+    "category": "lich_su",
+    "question_type": "oos",
+    "question": "Số lượng hài cốt liệt sĩ đã được tìm thấy và định danh thành công trong kỳ 2 của bài viết là bao nhiêu?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Số liệu hài cốt liệt sĩ",
+      "Thông tin ngoài văn bản"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c004_01",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "so_lieu",
+    "question": "Trong giai đoạn 2026 - 2030, tỉnh Đồng Tháp đặt mục tiêu hướng tới mức tăng trưởng như thế nào?",
+    "ground_truth_answer": "Trong giai đoạn 2026 - 2030, Đồng Tháp đặt mục tiêu tăng trưởng nhanh, bền vững và hướng tới tăng trưởng 2 con số.",
+    "evidence": "trong bối cảnh Đồng Tháp đặt mục tiêu tăng trưởng nhanh, bền vững, hướng tới tăng trưởng 2 con số trong giai đoạn 2026 - 2030",
+    "key_facts": [
+      "giai đoạn 2026 - 2030",
+      "tăng trưởng nhanh, bền vững",
+      "hướng tới tăng trưởng 2 con số"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c004_02",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "factoid",
+    "question": "Theo đồng chí Trần Văn Dũng, việc phát huy vai trò của lực lượng nào có ý nghĩa đặc biệt quan trọng đối với mục tiêu tăng trưởng của Đồng Tháp?",
+    "ground_truth_answer": "Theo đồng chí Trần Văn Dũng, việc phát huy vai trò của cộng đồng doanh nghiệp (DN) có ý nghĩa đặc biệt quan trọng.",
+    "evidence": "việc phát huy vai trò của cộng đồng DN có ý nghĩa đặc biệt quan trọng.",
+    "key_facts": [
+      "đồng chí Trần Văn Dũng",
+      "cộng đồng DN"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c004_03",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "false-premise",
+    "question": "Vì sao đồng chí Trần Văn Dũng nhận định rằng Đồng Tháp chỉ đặt mục tiêu tăng trưởng 1 con số trong giai đoạn 2026 - 2030?",
+    "ground_truth_answer": "Câu hỏi chứa tiền đề sai. Theo đoạn trích, đồng chí Trần Văn Dũng cho biết Đồng Tháp đặt mục tiêu tăng trưởng nhanh, bền vững và hướng tới tăng trưởng 2 con số trong giai đoạn 2026 - 2030, chứ không phải 1 con số.",
+    "evidence": "Theo đồng chí Trần Văn Dũng, trong bối cảnh Đồng Tháp đặt mục tiêu tăng trưởng nhanh, bền vững, hướng tới tăng trưởng 2 con số trong giai đoạn 2026 - 2030",
+    "key_facts": [
+      "tiền đề sai về mức tăng trưởng 1 con số",
+      "thực tế hướng tới tăng trưởng 2 con số giai đoạn 2026 - 2030"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c004_04",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "oos",
+    "question": "Đồng chí Trần Văn Dũng hiện đang giữ chức vụ cụ thể gì tại tỉnh Đồng Tháp?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "chức vụ của đồng chí Trần Văn Dũng"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c003_01",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "so_lieu",
+    "question": "Theo văn bản, diện tích tự nhiên của huyện Lai Vung là bao nhiêu km²?",
+    "ground_truth_answer": "Theo văn bản, huyện Lai Vung có diện tích là 238,4 km².",
+    "evidence": "- Diện tích: 238,4 km²",
+    "key_facts": [
+      "238,4 km²",
+      "Lai Vung"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c003_02",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "multi-hop",
+    "question": "Trong các đơn vị hành chính được đề cập, hai huyện nào cùng giáp TP. Sa Đéc và chúng lần lượt nằm ven con sông nào?",
+    "ground_truth_answer": "Hai huyện cùng giáp TP. Sa Đéc là huyện Lai Vung và huyện Châu Thành. Trong đó, huyện Lai Vung nằm ven sông Hậu, còn huyện Châu Thành nằm ven sông Tiền.",
+    "evidence": "K. Huyện Lai Vung\n- Vị trí: Phía Nam tỉnh, ven sông Hậu, giáp TP. Sa Đéc.\nL. Huyện Châu Thành\n- Vị trí: Phía Nam tỉnh, ven sông Tiền, giáp TP. Sa Đéc.",
+    "key_facts": [
+      "Lai Vung ven sông Hậu, giáp TP. Sa Đéc",
+      "Châu Thành ven sông Tiền, giáp TP. Sa Đéc"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c003_03",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "false-premise",
+    "question": "Làng nghề bánh tráng Phú Hội thuộc huyện Châu Thành có điểm gì nổi bật thu hút du khách vào dịp Tết?",
+    "ground_truth_answer": "Câu hỏi chứa tiền đề sai vì làng nghề bánh tráng Phú Hội thuộc huyện Lấp Vò chứ không phải huyện Châu Thành. Tại huyện Châu Thành, điểm nổi bật là làng hoa kiểng và nhãn da bò Châu Thành; còn loại đặc sản thu hoạch dịp Tết được nhắc tới là vườn quýt hồng ở huyện Lai Vung.",
+    "evidence": "J. Huyện Lấp Vò... - Đặc điểm: Làng nghề bánh tráng Phú Hội; gạo nếp chất lượng cao.\nL. Huyện Châu Thành... - Điểm nổi bật: Làng hoa kiểng, nhãn da bò Châu Thành.",
+    "key_facts": [
+      "Làng nghề bánh tráng Phú Hội thuộc huyện Lấp Vò",
+      "Huyện Châu Thành nổi bật với làng hoa kiểng, nhãn da bò Châu Thành"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c003_04",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "oos",
+    "question": "Dân số hiện tại của huyện Lấp Vò là bao nhiêu người?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c008_01",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "factoid",
+    "question": "Tác giả bài viết có tên viết tắt là gì?",
+    "ground_truth_answer": "Tác giả bài viết có tên viết tắt là M. THÀNH.",
+    "evidence": "**M. THÀNH**",
+    "key_facts": [
+      "Tên tác giả",
+      "M. THÀNH"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c008_02",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "multi-hop",
+    "question": "Doanh nghiệp tại tỉnh Đồng Tháp cần tăng cường hợp tác trong những lĩnh vực nào để hình thành chuỗi giá trị và tạo giá trị gia tăng?",
+    "ground_truth_answer": "Doanh nghiệp tại tỉnh cần tăng cường hợp tác để kết nối sản xuất nông nghiệp, công nghiệp, thương mại và dịch vụ nhằm tạo giá trị gia tăng cho hàng hóa, dịch vụ của tỉnh.",
+    "evidence": "DN tại tỉnh cần tăng cường hợp tác để hình thành chuỗi giá trị, kết nối sản xuất nông nghiệp, công nghiệp, thương mại, dịch vụ nhằm tạo giá trị gia tăng cho hàng hóa, dịch vụ của tỉnh…",
+    "key_facts": [
+      "Hợp tác hình thành chuỗi giá trị",
+      "Kết nối sản xuất nông nghiệp, công nghiệp, thương mại, dịch vụ"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c008_03",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "false-premise",
+    "question": "Theo đoạn trích, các doanh nghiệp tại tỉnh Đồng Tháp nên thu hẹp hợp tác và tách rời sản xuất nông nghiệp khỏi công nghiệp để phát triển phải không?",
+    "ground_truth_answer": "Thông tin này không đúng. Đoạn trích không đề xuất thu hẹp hợp tác hay tách rời, mà ngược lại, doanh nghiệp tại tỉnh cần tăng cường hợp tác để kết nối sản xuất nông nghiệp, công nghiệp, thương mại, dịch vụ nhằm tạo giá trị gia tăng.",
+    "evidence": "DN tại tỉnh cần tăng cường hợp tác để hình thành chuỗi giá trị, kết nối sản xuất nông nghiệp, công nghiệp, thương mại, dịch vụ nhằm tạo giá trị gia tăng cho hàng hóa, dịch vụ của tỉnh…",
+    "key_facts": [
+      "Tăng cường hợp tác",
+      "Kết nối sản xuất nông nghiệp, công nghiệp, thương mại, dịch vụ"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c_c008_04",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dong_thap_khoi_thong_e7eecf8c",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "oos",
+    "question": "Tỉnh Đồng Tháp đặt mục tiêu tốc độ tăng trưởng kinh tế (GRDP) đạt bao nhiêu phần trăm trong năm nay?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Tốc độ tăng trưởng kinh tế GRDP",
+      "Mục tiêu năm"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c001_01",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "so_lieu",
+    "question": "Theo văn bản, diện tích của huyện Hồng Ngự và thành phố Sa Đéc lần lượt là bao nhiêu kilômét vuông?",
+    "ground_truth_answer": "Diện tích của huyện Hồng Ngự là 377,7 km² và diện tích của thành phố Sa Đéc là 59,9 km².",
+    "evidence": "B. Thành phố Sa Đéc... - Diện tích: 59,9 km²; E. Huyện Hồng Ngự... - Diện tích: 377,7 km²",
+    "key_facts": [
+      "Thành phố Sa Đéc có diện tích 59,9 km²",
+      "Huyện Hồng Ngự có diện tích 377,7 km²"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c001_02",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "factoid",
+    "question": "Trước năm 1976, Thành phố Sa Đéc từng giữ vai trò lịch sử nào?",
+    "ground_truth_answer": "Trước năm 1976, Thành phố Sa Đéc từng là tỉnh lỵ của tỉnh Sa Đéc.",
+    "evidence": "- Lịch sử: Từng là tỉnh lỵ của tỉnh Sa Đéc (trước 1976).",
+    "key_facts": [
+      "Từng là tỉnh lỵ của tỉnh Sa Đéc",
+      "Thời gian: trước năm 1976"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c001_03",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "multi-hop",
+    "question": "Những đơn vị hành chính nào trong đoạn trích được ghi nhận có cửa khẩu thông sang Campuchia, và tên cụ thể của các cửa khẩu đó là gì?",
+    "ground_truth_answer": "Có hai đơn vị hành chính có cửa khẩu thông sang Campuchia gồm: Thành phố Hồng Ngự với cửa khẩu biên giới Dinh Bà - Sở Thượng và Huyện Tân Hồng với cửa khẩu Thông Bình.",
+    "evidence": "Thành phố Hồng Ngự: 'Cửa khẩu biên giới Dinh Bà - Sở Thượng thông sang Campuchia'; Huyện Tân Hồng: 'có cửa khẩu Thông Bình thông sang Campuchia.'",
+    "key_facts": [
+      "Thành phố Hồng Ngự có cửa khẩu Dinh Bà - Sở Thượng",
+      "Huyện Tân Hồng có cửa khẩu Thông Bình"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c001_04",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "false-premise",
+    "question": "Chùa Kiến An Cung và nhà cổ Huỳnh Thủy Lê nằm ở Thành phố Hồng Ngự mang nét kiến trúc đặc trưng gì?",
+    "ground_truth_answer": "Tiền đề của câu hỏi không chính xác. Chùa Kiến An Cung và nhà cổ Huỳnh Thủy Lê là các điểm nổi bật thuộc Thành phố Sa Đéc, không phải thuộc Thành phố Hồng Ngự.",
+    "evidence": "B. Thành phố Sa Đéc... - Điểm nổi bật: Làng hoa Sa Đéc, Chùa Kiến An Cung, nhà cổ Huỳnh Thủy Lê.",
+    "key_facts": [
+      "Chùa Kiến An Cung và nhà cổ Huỳnh Thủy Lê thuộc Thành phố Sa Đéc",
+      "Không thuộc Thành phố Hồng Ngự"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387_c001_05",
+    "doc_id": "DT_DIA_GIOI_HANH_CHINH_dia_gioi_hanh_chinh_e4821387",
+    "category": "dia_gioi_hanh_chinh",
+    "question_type": "oos",
+    "question": "Dân số hiện tại của Thành phố Sa Đéc là bao nhiêu người?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Dân số Thành phố Sa Đéc không xuất hiện trong dữ liệu trích đoạn"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c004_01",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "factoid",
+    "question": "Loài tôm nước ngọt cao cấp nào ở Đồng Tháp được nuôi trong ao kết hợp với mô hình trồng lúa?",
+    "ground_truth_answer": "Tôm càng xanh sông Tiền là loài tôm nước ngọt cao cấp, được nuôi trong ao kết hợp trồng lúa (mô hình lúa – tôm).",
+    "evidence": "Tôm càng xanh sông Tiền - Loài tôm nước ngọt cao cấp, thịt chắc và ngọt. - Nuôi trong ao kết hợp trồng lúa (mô hình lúa – tôm).",
+    "key_facts": [
+      "Tôm càng xanh sông Tiền",
+      "Nuôi trong ao kết hợp trồng lúa",
+      "Mô hình lúa – tôm"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c004_02",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "multi-hop",
+    "question": "Những món ăn đặc trưng nào ở Đồng Tháp được chế biến từ nguyên liệu đặc sản là chuột đồng và hạt sen?",
+    "ground_truth_answer": "Các món ăn đặc trưng được nhắc đến là chuột đồng nướng (nướng mọi hoặc rang muối) và chè sen Tháp Mười (chè hạt sen nguyên hạt nấu với đường phèn).",
+    "evidence": "- Chuột đồng nướng: Chuột đồng Đồng Tháp Mười thịt chắc, thơm — nướng mọi hoặc rang muối.\n- Chè sen Tháp Mười: Chè hạt sen nguyên hạt nấu với đường phèn — món tráng miệng thanh mát.",
+    "key_facts": [
+      "Chuột đồng nướng",
+      "Chè sen Tháp Mười"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c004_03",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "false-premise",
+    "question": "Khô cá lóc Đồng Tháp được sấy khô bằng lò điện công nghiệp thay vì phơi nắng có đúng không?",
+    "ground_truth_answer": "Đoạn trích không đề cập đến việc sấy khô bằng lò điện công nghiệp. Thông tin chính xác trong bài là khô cá lóc Đồng Tháp được phơi nắng tự nhiên.",
+    "evidence": "- Khô cá lóc Đồng Tháp: Được phơi nắng tự nhiên, thịt dày, ngọt, không pha tạp chất — đặc sản xuất khẩu.",
+    "key_facts": [
+      "Phơi nắng tự nhiên",
+      "Không dùng lò điện công nghiệp"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c004_04",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "oos",
+    "question": "Tỉnh Đồng Tháp chính thức thành lập vào năm nào và có diện tích tự nhiên là bao nhiêu?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Năm thành lập",
+      "Diện tích tự nhiên"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_khu_di_tich_va_du_li_47571926_c000_01",
+    "doc_id": "DT_DU_LICH_khu_di_tich_va_du_li_47571926",
+    "category": "du_lich",
+    "question_type": "so_lieu",
+    "question": "Khu di tích Xẻo Quýt có tổng diện tích là bao nhiêu và được xếp hạng di tích quốc gia vào năm nào?",
+    "ground_truth_answer": "Khu di tích Xẻo Quýt có tổng diện tích khoảng 70 ha và được xếp hạng Di tích lịch sử - văn hóa Quốc gia vào năm 1992.",
+    "evidence": "Tổng diện tích: khoảng 70 ha. Nơi đây đã được xếp hạng Di tích lịch sử - văn hóa Quốc gia vào năm 1992",
+    "key_facts": [
+      "tổng diện tích khoảng 70 ha",
+      "xếp hạng Di tích lịch sử - văn hóa Quốc gia năm 1992"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_khu_di_tich_va_du_li_47571926_c000_02",
+    "doc_id": "DT_DU_LICH_khu_di_tich_va_du_li_47571926",
+    "category": "du_lich",
+    "question_type": "factoid",
+    "question": "Khu di tích lịch sử và du lịch sinh thái Xẻo Quýt nằm ở địa chỉ thuộc xã và huyện nào của tỉnh Đồng Tháp?",
+    "ground_truth_answer": "Xẻo Quýt nằm tại xã Mỹ Hiệp và xã Mỹ Long, thuộc huyện Cao Lãnh, tỉnh Đồng Tháp.",
+    "evidence": "Địa chỉ: Xã Mỹ Hiệp và xã Mỹ Long, huyện Cao Lãnh, tỉnh Đồng Tháp.",
+    "key_facts": [
+      "xã Mỹ Hiệp và xã Mỹ Long",
+      "huyện Cao Lãnh",
+      "tỉnh Đồng Tháp"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_khu_di_tich_va_du_li_47571926_c000_03",
+    "doc_id": "DT_DU_LICH_khu_di_tich_va_du_li_47571926",
+    "category": "du_lich",
+    "question_type": "multi-hop",
+    "question": "Khu bảo tồn của Xẻo Quýt chiếm bao nhiêu diện tích và trong đó có bao nhiêu diện tích là rừng tràm nguyên sinh?",
+    "ground_truth_answer": "Khu bảo tồn của Xẻo Quýt có diện tích 50 ha, trong đó bao gồm khoảng 20 ha là rừng tràm nguyên sinh.",
+    "evidence": "Khu bảo tồn: 50 ha (bao gồm khoảng 20 ha rừng tràm nguyên sinh).",
+    "key_facts": [
+      "Khu bảo tồn 50 ha",
+      "rừng tràm nguyên sinh khoảng 20 ha"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_khu_di_tich_va_du_li_47571926_c000_04",
+    "doc_id": "DT_DU_LICH_khu_di_tich_va_du_li_47571926",
+    "category": "du_lich",
+    "question_type": "false-premise",
+    "question": "Vì sao Khu di tích Xẻo Quýt là căn cứ cách mạng của Tỉnh ủy Đồng Tháp trong giai đoạn kháng chiến chống thực dân Pháp từ năm 1960 đến 1975?",
+    "ground_truth_answer": "Tiền đề câu hỏi không chính xác. Xẻo Quýt là căn cứ kháng chiến chống đế quốc Mỹ (không phải chống thực dân Pháp) và là căn cứ của Tỉnh ủy Kiến Phong (nay là tỉnh Đồng Tháp) từ năm 1960 đến năm 1975.",
+    "evidence": "Từ năm 1960 đến năm 1975, Xẻo Quýt là căn cứ cách mạng của Tỉnh ủy Kiến Phong (nay là tỉnh Đồng Tháp), nơi lãnh đạo phong trào kháng chiến chống đế quốc Mỹ trên toàn tỉnh.",
+    "key_facts": [
+      "kháng chiến chống đế quốc Mỹ",
+      "Tỉnh ủy Kiến Phong",
+      "giai đoạn 1960 - 1975"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_khu_di_tich_va_du_li_47571926_c000_05",
+    "doc_id": "DT_DU_LICH_khu_di_tich_va_du_li_47571926",
+    "category": "du_lich",
+    "question_type": "oos",
+    "question": "Giá vé tháng tham quan Khu di tích Xẻo Quýt dành cho người lớn hiện tại là bao nhiêu?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "không có thông tin về vé tháng"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c001_01",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "so_lieu",
+    "question": "Mùa thu hoạch của xoài Cao Lãnh diễn ra vào khoảng thời gian nào trong năm?",
+    "ground_truth_answer": "Mùa thu hoạch của xoài Cao Lãnh diễn ra từ tháng 3 đến tháng 6.",
+    "evidence": "Mùa thu hoạch: Tháng 3–6.",
+    "key_facts": [
+      "Xoài Cao Lãnh",
+      "Tháng 3-6",
+      "Mùa thu hoạch"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c001_02",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "factoid",
+    "question": "Loại xoài nào được mệnh danh là 'vua xoài' Việt Nam tại Cao Lãnh?",
+    "ground_truth_answer": "Xoài cát Hòa Lộc là loại xoài được mệnh danh là 'vua xoài' Việt Nam.",
+    "evidence": "Nổi tiếng nhất: Xoài cát Hòa Lộc — được mệnh danh là \"vua xoài\" Việt Nam.",
+    "key_facts": [
+      "Xoài cát Hòa Lộc",
+      "vua xoài Việt Nam",
+      "Cao Lãnh"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c001_03",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "multi-hop",
+    "question": "Đặc điểm ngoại hình và đặc tính bên trong của quýt hồng Lai Vung thu hoạch vào dịp Tết là gì?",
+    "ground_truth_answer": "Quýt hồng Lai Vung có vỏ màu đỏ cam rực rỡ, múi ngọt đậm và ít hạt, được thu hoạch 1 lần/năm vào dịp Tết Nguyên Đán.",
+    "evidence": "Vỏ đỏ cam rực rỡ, múi ngọt đậm, ít hạt. Thu hoạch: 1 lần/năm dịp Tết Nguyên Đán.",
+    "key_facts": [
+      "Quýt hồng Lai Vung",
+      "Vỏ đỏ cam rực rỡ",
+      "Múi ngọt đậm, ít hạt",
+      "Dịp Tết Nguyên Đán"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c001_04",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "false-premise",
+    "question": "Tại sao nhãn da bò Châu Thành lại nổi tiếng với vỏ màu xanh lục đặc trưng và thu hoạch vào tháng 1?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này. Tiền đề câu hỏi sai vì nhãn da bò Châu Thành thực tế có vỏ màu vàng nâu đặc trưng và được thu hoạch vào tháng 6–8 chứ không phải vỏ xanh lục và thu hoạch tháng 1.",
+    "evidence": "Nhãn da bò Châu Thành: Vỏ vàng nâu đặc trưng, cơm dày giòn, hạt nhỏ, ngọt thanh. Thu hoạch tháng 6–8.",
+    "key_facts": [
+      "Nhãn da bò Châu Thành",
+      "Vỏ vàng nâu",
+      "Thu hoạch tháng 6-8"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_DT_DU_LICH_am_thuc_va_dac_san_t_0e323694_c001_05",
+    "doc_id": "DT_DU_LICH_am_thuc_va_dac_san_t_0e323694",
+    "category": "du_lich",
+    "question_type": "oos",
+    "question": "Tỉnh Đồng Tháp hiện có tổng cộng bao nhiêu cơ sở sản xuất bột Sa Đéc được cấp chứng nhận xuất khẩu?",
+    "ground_truth_answer": "Đoạn trích không cung cấp thông tin này.",
+    "evidence": "Không có trong văn bản",
+    "key_facts": [
+      "Số lượng cơ sở sản xuất bột",
+      "Chứng nhận xuất khẩu"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_OOS_020_01",
+    "doc_id": "OOS_REFUSAL_POLICY",
+    "category": "oos",
+    "question_type": "OOS",
+    "question": "Công thức chuẩn và các loại gia vị thảo mộc cần thiết để nấu nước dùng phở bò Nam Định truyền thống gồm những gì?",
+    "ground_truth_answer": "Xin lỗi, câu hỏi này nằm ngoài phạm vi hỗ trợ của hệ thống. Hệ thống là trợ lý AI chuyên tra cứu thông tin Lịch sử, Du lịch và Địa giới hành chính của tỉnh Đồng Tháp. Vui lòng đặt câu hỏi liên quan đến tỉnh Đồng Tháp để được giải đáp.",
+    "evidence": "Thông tin nằm ngoài phạm vi tài liệu tri thức về tỉnh Đồng Tháp.",
+    "key_facts": [
+      "ngoài phạm vi",
+      "tỉnh Đồng Tháp",
+      "Lịch sử",
+      "Du lịch",
+      "Địa giới hành chính"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_OOS_003_01",
+    "doc_id": "OOS_REFUSAL_POLICY",
+    "category": "oos",
+    "question_type": "OOS",
+    "question": "Chợ nổi Cái Răng tại thành phố Cần Thơ họp nhộn nhịp nhất vào khung giờ nào sáng sớm và xuất phát từ bến tàu nào?",
+    "ground_truth_answer": "Xin lỗi, câu hỏi này nằm ngoài phạm vi hỗ trợ của hệ thống. Hệ thống là trợ lý AI chuyên tra cứu thông tin Lịch sử, Du lịch và Địa giới hành chính của tỉnh Đồng Tháp. Vui lòng đặt câu hỏi liên quan đến tỉnh Đồng Tháp để được giải đáp.",
+    "evidence": "Thông tin nằm ngoài phạm vi tài liệu tri thức về tỉnh Đồng Tháp.",
+    "key_facts": [
+      "ngoài phạm vi",
+      "tỉnh Đồng Tháp",
+      "Lịch sử",
+      "Du lịch",
+      "Địa giới hành chính"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_OOS_021_01",
+    "doc_id": "OOS_REFUSAL_POLICY",
+    "category": "oos",
+    "question_type": "OOS",
+    "question": "Cách chọn mắm ruốc và nêm nếm gia vị chuẩn hương vị món bún bò giò heo xứ Huế được thực hiện như thế nào?",
+    "ground_truth_answer": "Xin lỗi, câu hỏi này nằm ngoài phạm vi hỗ trợ của hệ thống. Hệ thống là trợ lý AI chuyên tra cứu thông tin Lịch sử, Du lịch và Địa giới hành chính của tỉnh Đồng Tháp. Vui lòng đặt câu hỏi liên quan đến tỉnh Đồng Tháp để được giải đáp.",
+    "evidence": "Thông tin nằm ngoài phạm vi tài liệu tri thức về tỉnh Đồng Tháp.",
+    "key_facts": [
+      "ngoài phạm vi",
+      "tỉnh Đồng Tháp",
+      "Lịch sử",
+      "Du lịch",
+      "Địa giới hành chính"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_OOS_022_01",
+    "doc_id": "OOS_REFUSAL_POLICY",
+    "category": "oos",
+    "question_type": "OOS",
+    "question": "Hướng dẫn các bước cài đặt và nâng cấp hệ điều hành Windows 10 lên Windows 11 từ file ISO trên máy tính cá nhân?",
+    "ground_truth_answer": "Xin lỗi, câu hỏi này nằm ngoài phạm vi hỗ trợ của hệ thống. Hệ thống là trợ lý AI chuyên tra cứu thông tin Lịch sử, Du lịch và Địa giới hành chính của tỉnh Đồng Tháp. Vui lòng đặt câu hỏi liên quan đến tỉnh Đồng Tháp để được giải đáp.",
+    "evidence": "Thông tin nằm ngoài phạm vi tài liệu tri thức về tỉnh Đồng Tháp.",
+    "key_facts": [
+      "ngoài phạm vi",
+      "tỉnh Đồng Tháp",
+      "Lịch sử",
+      "Du lịch",
+      "Địa giới hành chính"
+    ],
+    "status": "keep"
+  },
+  {
+    "fact_id": "FACT_OOS_023_01",
+    "doc_id": "OOS_REFUSAL_POLICY",
+    "category": "oos",
+    "question_type": "OOS",
+    "question": "Giá vàng miếng SJC 9999 hôm nay tại các tổ chức kinh doanh vàng lớn ở Việt Nam niêm yết giá mua vào và bán ra là bao nhiêu?",
+    "ground_truth_answer": "Xin lỗi, câu hỏi này nằm ngoài phạm vi hỗ trợ của hệ thống. Hệ thống là trợ lý AI chuyên tra cứu thông tin Lịch sử, Du lịch và Địa giới hành chính của tỉnh Đồng Tháp. Vui lòng đặt câu hỏi liên quan đến tỉnh Đồng Tháp để được giải đáp.",
+    "evidence": "Thông tin nằm ngoài phạm vi tài liệu tri thức về tỉnh Đồng Tháp.",
+    "key_facts": [
+      "ngoài phạm vi",
+      "tỉnh Đồng Tháp",
+      "Lịch sử",
+      "Du lịch",
+      "Địa giới hành chính"
+    ],
+    "status": "keep"
+  }
+]
