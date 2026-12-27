@@ -1,3 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 _bo_qua/backup_lan1_258mau/model4_sft_qlora/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
+_bo_qua/backup_lan1_258mau/model5_raft_qlora/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
+checkpoints/model4_sft_qlora_v3/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
+checkpoints/model5_raft_qlora_v3/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
